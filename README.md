@@ -1,35 +1,29 @@
 # VitalSync
 
-Basit bir sağlık/egzersiz takip uygulaması.
+VitalSync is a Python-based fitness tracking application that calculates
+calorie burn, activity intensity, and provides recovery advice.
 
-## Nasıl Çalıştırılır
+## Features
 
-### 1) Streamlit (Tavsiye)
-1. Sanal ortam oluşturun (opsiyonel ama önerilir).
-2. Gerekli paketleri yükleyin:
+- User profile management
+- Activity session tracking
+- Step tracking
+- Calorie burn calculation using MET values
+- Smart recovery advice
+- Streamlit dashboard
 
-```bash
-pip install -r requirements.txt
-```
+## Technologies
 
-3. Aşağıdaki komutu çalıştırın:
+- Python
+- Dataclasses
+- Streamlit
 
-```bash
+## Run the project
+
+Install dependencies:
+
+pip install streamlit pandas
+
+Run dashboard:
+
 streamlit run dashboard.py
-```
-
-Tarayıcınızda interaktif bir panel açılacaktır.
-
-### 2) CLI (Komut Satırı)
-Eğer Streamlit yüklü değilse veya komut satırı ile çalışmak isterseniz:
-
-```bash
-python dashboard.py --cli
-```
-
-## Proje Yapısı
-
-- `dashboard.py`: Web + CLI arayüzü
-- `engine.py`: Hesaplamalar (kalori, MET, tavsiye)
-- `models.py`: Veri modelleri
-
